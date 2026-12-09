@@ -13387,7 +13387,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25905 "
+		(property "LCSC" "C25905"
 			(at 270.51 88.9 90)
 			(hide yes)
 			(show_name no)
@@ -13645,7 +13645,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25905 "
+		(property "LCSC" "C25905"
 			(at 97.79 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -14497,7 +14497,7 @@
 				)
 			)
 		)
-		(property "Value" "MIC5504-3.3YM5"
+		(property "Value" "ME6211C33M5G-N"
 			(at 152.4 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14518,7 +14518,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/MIC550X.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/d15331d096a848ac81a26b001a32d4e3.pdf"
 			(at 146.05 20.32 0)
 			(hide yes)
 			(show_name no)
@@ -14540,7 +14540,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3021093"
+		(property "LCSC" "C82942"
 			(at 152.4 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -14639,7 +14639,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25905 "
+		(property "LCSC" "C25905"
 			(at 49.53 30.48 90)
 			(hide yes)
 			(show_name no)
@@ -14891,7 +14891,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25905 "
+		(property "LCSC" "C25905"
 			(at 262.89 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -15326,7 +15326,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25905 "
+		(property "LCSC" "C25905"
 			(at 255.27 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -17200,7 +17200,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C25131"
 			(at 73.66 73.66 90)
 			(hide yes)
 			(show_name no)
@@ -17901,7 +17901,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25905 "
+		(property "LCSC" "C25905"
 			(at 30.48 74.93 90)
 			(hide yes)
 			(show_name no)
@@ -20186,7 +20186,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25905 "
+		(property "LCSC" "C25905"
 			(at 49.53 27.94 90)
 			(hide yes)
 			(show_name no)
@@ -20368,7 +20368,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25905 "
+		(property "LCSC" "C25905"
 			(at 262.89 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -21080,7 +21080,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25905 "
+		(property "LCSC" "C25905"
 			(at 204.47 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -21326,7 +21326,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C25131"
 			(at 73.66 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -21416,7 +21416,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25905 "
+		(property "LCSC" "C25741"
 			(at 218.44 130.81 90)
 			(hide yes)
 			(show_name no)
@@ -21596,7 +21596,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25905 "
+		(property "LCSC" "C25905"
 			(at 212.09 147.32 90)
 			(hide yes)
 			(show_name no)
@@ -21855,7 +21855,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25905 "
+		(property "LCSC" "C25905"
 			(at 204.47 93.98 90)
 			(hide yes)
 			(show_name no)
@@ -22300,7 +22300,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25905 "
+		(property "LCSC" "C25905"
 			(at 38.1 74.93 90)
 			(hide yes)
 			(show_name no)
