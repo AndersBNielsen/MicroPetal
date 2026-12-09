@@ -3387,7 +3387,7 @@
 				)
 			)
 		)
-		(property "Value" "ME6211C33M5G-N"
+		(property "Value" "MIC5504-3.3YM5"
 			(at 0 2.4 0)
 			(layer "F.Fab")
 			(uuid "87035ab2-e685-43fc-b584-246e832d3e57")
@@ -3398,7 +3398,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/d15331d096a848ac81a26b001a32d4e3.pdf"
+		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/MIC550X.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3422,7 +3422,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C82942"
+		(property "LCSC" "C3021093"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")

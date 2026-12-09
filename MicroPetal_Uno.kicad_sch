@@ -14497,7 +14497,7 @@
 				)
 			)
 		)
-		(property "Value" "ME6211C33M5G-N"
+		(property "Value" "MIC5504-3.3YM5"
 			(at 152.4 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14518,7 +14518,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/d15331d096a848ac81a26b001a32d4e3.pdf"
+		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/MIC550X.pdf"
 			(at 146.05 20.32 0)
 			(hide yes)
 			(show_name no)
@@ -14540,7 +14540,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C82942"
+		(property "LCSC" "C3021093"
 			(at 152.4 26.67 0)
 			(hide yes)
 			(show_name no)
